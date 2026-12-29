@@ -82,8 +82,8 @@ private_lane :smf_deploy_build_variant do |options|
   use_sentry = has_sentry_project_settings || has_sentry_variant_settings
   UI.message("Will upload to Sentry: #{use_sentry}")
 
-  # The default value of push_generated_code depends on whether Strings are synced with PhraseApp. If PhraseApp should be synced, the default is true
-  push_generated_code = (build_variant_config[:push_generated_code].nil? ? (build_variant_config[:phrase_app_script] != nil) : build_variant_config[:push_generated_code])
+  # Generated code is only committed when the build variant opts in
+  push_generated_code = build_variant_config[:push_generated_code] == true
 
   # Cleanup the temporary MetaJSON folder in case it exists from a former build
   if generateMetaJSON != false
@@ -109,15 +109,12 @@ private_lane :smf_deploy_build_variant do |options|
     smf_verify_common_itc_upload_errors
   end
 
-  # Sync Phrase App
-  smf_sync_strings_with_phrase_app
-
   # Build and archive the IPA
   smf_archive_ipa(
     bulk_deploy_params: bulk_deploy_params
     )
 
-  # Commit generated code. There can be changes eg. from PhraseApp + R.swift
+  # Commit generated code, e.g. changes from R.swift
   if push_generated_code
     smf_commit_generated_code
   end

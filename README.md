@@ -44,7 +44,6 @@ If we would only provide the parameters which are currently needed, we would nee
 - [x] Releases CocoaPod Pods in the official and private Spec repos
 - [x] Creates special build outputs for UI tests
 - [x] Creates release notes based on the commit history
-- [x] Syncs Strings with PhraseApp
 - [x] Sends notifications via mail and HipChat with status updates
 - [x] Collects project insights which are added to MetaJSON
 

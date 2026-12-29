@@ -11,7 +11,6 @@
 			"hockeyapp_id"						: "0123456789101112131415161718",
 			"team_id"							: "ABCDEFGHIJ",
 			"code_signing_identity"				: "iPhone Distribution: Smart Mobile Factory GmbH",
-			"phrase_app_script"					: "fastlane/sync-hidrive-with-phraseapp.sh",
 			"attach_build_outputs_to_github"	: true
 		},
 		"hidrive_beta": {
