@@ -16,7 +16,6 @@ Steps are lanes and functions which perform a simple task. Not like flow which c
 - iTunesConnect
 - MetaJSON
 - Notifications
-- PhraseApp
 - UI-Tests
 - Xcode-Build
 

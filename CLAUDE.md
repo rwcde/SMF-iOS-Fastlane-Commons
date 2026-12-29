@@ -20,7 +20,7 @@ All project-specific behavior is controlled via `Config.json` (not function para
 
 **Steps** (`fastlane/steps/`)
 - Granular, single-purpose tasks grouped by topic
-- Groups: CocoaPods, Danger, Git, GitHub, HockeyApp, iTunesConnect, MetaJSON, Notifications, PhraseApp, UI-Tests, Xcode-Build
+- Groups: CocoaPods, Danger, Git, GitHub, HockeyApp, iTunesConnect, MetaJSON, Notifications, UI-Tests, Xcode-Build
 - Called by flows, not directly from projects
 
 **Constants** (`fastlane/utils/Constants.rb`)
@@ -57,9 +57,6 @@ Array at root level for app extensions (e.g., ["findersync", "widget"])
 ### Danger Configuration
 Nested under `danger_config`, merged with `danger/danger_defaults.json`
 
-### PhraseApp Integration
-Nested under build variant's `phrase_app` key with project_id, locales, format, files, base_directory
-
 ### Sparkle (macOS Updates)
 Nested under build variant's `sparkle` key for DMG distribution
 
@@ -70,16 +67,15 @@ Nested under build variant's `sparkle` key for DMG distribution
 2. Install CocoaPods
 3. Increment build number (optional)
 4. Verify Git tag doesn't exist
-5. Sync PhraseApp strings
-6. Archive IPA
-7. Commit generated code
-8. Run unit tests (stores coverage in MetaJSON)
-9. Commit build number
-10. Build simulator app (for UI tests)
-11. Collect changelog from Git commits
-12. Upload to HockeyApp and/or App Store Connect
-13. Create Git tag and GitHub release
-14. Send notifications
+5. Archive IPA
+6. Commit generated code
+7. Run unit tests (stores coverage in MetaJSON)
+8. Commit build number
+9. Build simulator app (for UI tests)
+10. Collect changelog from Git commits
+11. Upload to HockeyApp and/or App Store Connect
+12. Create Git tag and GitHub release
+13. Send notifications
 
 ### Pod Publishing Flow (fastlane/flow/Pod.rb)
 1. Verify on correct branch
@@ -185,7 +181,6 @@ fastlane/
 │   ├── Danger.rb
 │   ├── MetaJSON.rb
 │   ├── Notifications.rb
-│   ├── PhraseApp.rb
 │   ├── Sentry.rb
 │   ├── Pipeline.rb
 │   └── UI-Tests.rb
