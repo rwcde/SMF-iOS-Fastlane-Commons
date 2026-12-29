@@ -130,7 +130,7 @@ config = JSON.parse(File.read('Config.json'))
 before_all do
   # Import the Fastlane Commons Repo
   fastlane_commons_branch = config["project"]["fastlane_commons_branch"]
-  import_from_git(url: "git@github.com:smartmobilefactory/SMF-iOS-Fastlane-Commons.git", branch: fastlane_commons_branch)
+  import_from_git(url: "git@github.com:rwcde/SMF-iOS-Fastlane-Commons.git", branch: fastlane_commons_branch)
 end
 ```
 
