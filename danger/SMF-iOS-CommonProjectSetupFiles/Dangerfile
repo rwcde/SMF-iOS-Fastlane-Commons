@@ -18,7 +18,7 @@ def find_submodule_common_project_setup_files_commit()
 end
 
 def fetch_github_common_project_setup_files_branches()
-  uri = URI.parse('https://api.github.com/repos/smartmobilefactory/SMF-iOS-CommonProjectSetupFiles/branches')
+  uri = URI.parse('https://api.github.com/repos/rwcde/SMF-iOS-CommonProjectSetupFiles/branches')
   http = Net::HTTP.new(uri.host, uri.port)
   http.use_ssl = true
   request = Net::HTTP::Get.new(uri.request_uri)

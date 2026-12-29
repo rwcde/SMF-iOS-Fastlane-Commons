@@ -164,7 +164,7 @@ Project insights tool (separate system). Generated in `.MetaJSON-temp/` folder, 
 Self-hosted at `https://sentry.solutions.smfhq.com/`. Upload dSYMs after HockeyApp upload using fastlane-plugin-sentry.
 
 ### Match for Code Signing
-Uses `$FASTLANE_MATCH_REPO_URL` pointing to `git@github.com:smartmobilefactory/SMF-iOS-Fastlane-Match.git`
+Uses `$FASTLANE_MATCH_REPO_URL` pointing to `git@github.com:rwcde/SMF-iOS-Fastlane-Match.git`
 
 ## File Structure
 

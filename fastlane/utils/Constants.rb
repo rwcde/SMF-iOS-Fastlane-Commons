@@ -40,4 +40,4 @@ $SENTRY_URL = "https://sentry.solutions.smfhq.com/"
 $SENTRY_AUTH_TOKEN = ENV["SENTRY_API_ACCESS_TOKEN"]
 
 # match
-$FASTLANE_MATCH_REPO_URL = "git@github.com:smartmobilefactory/SMF-iOS-Fastlane-Match.git"
+$FASTLANE_MATCH_REPO_URL = "git@github.com:rwcde/SMF-iOS-Fastlane-Match.git"

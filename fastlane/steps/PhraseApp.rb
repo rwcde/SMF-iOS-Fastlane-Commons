@@ -207,7 +207,7 @@ end
 # returns parent directory of the push/pull scripts on success
 # returns nil on error
 def clone_phraseapp_ci
-  url = "git@github.com:smartmobilefactory/Phraseapp-CI.git"
+  url = "git@github.com:rwcde/Phraseapp-CI.git"
   branch = "master"
   src_root = File.join(smf_workspace_dir, File.basename(url, File.extname(url)))
   if File.exists?(src_root)
