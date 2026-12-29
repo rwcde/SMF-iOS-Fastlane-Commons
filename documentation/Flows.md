@@ -60,9 +60,8 @@ This internal flow contains all the steps which are needed to deploy one app bui
 | Increments the build number | smf\_increment\_build\_number | ☑️ |
 | Verifies that the Git tag is not already existing | smf\_verify\_git\_tag\_is\_not\_already\_existing |
 | Verifies that common App Store Connect upload errors aren't present | smf\_verify\_common\_itc\_upload\_errors | ☑️ |
-| Syncs strings with PhraseApp | smf\_sync\_strings\_with\_phrase\_app |
 | Archives the app | smf\_archive\_ipa |
-| Push generated code which changed - might happen eg. with PhraseApp sync and R.swift in combination | smf\_commit\_generated\_code |
+| Push generated code which changed - might happen eg. with R.swift | smf\_commit\_generated\_code |
 | Store build errors and warnings in MetaJSON | | ☑️ |
 | Performs the unit tests and stores the code coverage in MetaJSON (optioanl) |
 | - Send a failure message to the CI HipChat room in case this step fails |
